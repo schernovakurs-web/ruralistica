@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Библиотека — Сельские исследования</title>
+  <meta name="description" content="Библиотека экспертной сети «Сельские исследования»: книги, статьи и аналитические издания.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Ubuntu:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+
+  <!-- ===================== ШАПКА ===================== -->
+  <header class="site-header">
+    <div class="container site-header__inner">      <a class="logo" href="index.html" aria-label="Сельские исследования — на главную">
+        <span class="logo__text">Сельские исследования<small>Экспертная сеть</small></span>
+      </a>
+
+      <button class="burger" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Открыть меню">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav" id="site-nav" aria-label="Основное меню">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="index.html">Главная</a></li>
+          <li><a class="nav__link" href="participants.html">Участники ЭС</a></li>
+          <li><a class="nav__link" href="social-design.html">Проекты</a></li>
+          <li><a class="nav__link" href="partners.html">Партнеры сети</a></li>
+          <li><a class="nav__link" href="library.html" aria-current="page">Библиотека</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Навигационная цепочка">
+          <ol><li><a href="index.html">Главная</a></li><li aria-current="page">Библиотека</li></ol>
+        </nav>
+        <h1 class="page-hero__title">Библиотека</h1>
+        <!-- ТЕКСТ-ЗАГЛУШКА -->
+        <p class="page-hero__lead">Открытый каталог материалов о сельских территориях: книги, статьи и аналитические издания участников сети</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="catalog-title" data-library>
+      <div class="container">
+        <h2 class="visually-hidden" id="catalog-title">Каталог материалов</h2>
+
+        <!-- ===================== ФИЛЬТРЫ И ПОИСК =====================
+             Типы материалов задаются атрибутом data-filter-type у кнопок
+             и data-type у карточек (book, article, аналитические издания).
+             Список годов заполняется автоматически. -->
+        <form class="filters" role="search" onsubmit="return false;">
+          <div class="search">
+            <label class="field__label" for="filter-search">Поиск по названию</label>
+            <input class="input" type="search" id="filter-search" placeholder="Например: занятость" autocomplete="off">
+          </div>
+          <div>
+            <label class="field__label" for="filter-year">Год</label>
+            <select class="select" id="filter-year">
+              <option value="all">Все годы</option>
+            </select>
+          </div>
+          <div class="filters__types">
+            <span class="field__label" id="type-label">Тип материала</span>
+            <div class="chips" role="group" aria-labelledby="type-label">
+              <button class="chip" type="button" data-filter-type="all" aria-pressed="true">все <span class="chip__count"></span></button>
+              <button class="chip" type="button" data-filter-type="book" aria-pressed="false">книга <span class="chip__count"></span></button>
+              <button class="chip" type="button" data-filter-type="article" aria-pressed="false">статья <span class="chip__count"></span></button>
+              <button class="chip" type="button" data-filter-type="аналитические издания" aria-pressed="false">аналитическое издание <span class="chip__count"></span></button>
+            </div>
+          </div>
+        </form>
+
+        <div class="results-bar">
+          <p class="results-info" style="margin:0" aria-live="polite">Найдено: <strong id="results-count">0 материалов</strong></p>
+          <button class="btn-link" type="button" data-filter-reset>Сбросить фильтры</button>
+        </div>
+
+        <!-- Реальные публикации загружаются из общего списка assets/js/publications.js -->
+        <ul class="pub-list"></ul>
+
+        <div class="empty-state" id="results-empty" hidden>
+          <p class="empty-state__title"><strong>Ничего не найдено</strong></p>
+          <p>Попробуйте изменить запрос или <button class="btn-link" type="button" data-filter-reset>сбросить фильтры</button>.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== ПОДВАЛ ===================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__top">
+        <div class="site-footer__contact">
+          <p class="site-footer__title">Экспертная сеть по исследованию сельских территорий</p>
+          <a class="site-footer__email" href="mailto:ruralistica@kubsu.ru">ruralistica@kubsu.ru</a>
+        </div>
+      </div>
+      <nav class="footer-nav" aria-label="Меню в подвале">
+        <ul class="footer-nav__list">
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="participants.html">Участники ЭС</a></li>
+          <li><a href="social-design.html">Проекты</a></li>
+          <li><a href="partners.html">Партнеры сети</a></li>
+          <li><a href="library.html" aria-current="page">Библиотека</a></li>
+        </ul>
+      </nav>
+      <p class="site-footer__bottom">© 2026</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/publications.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

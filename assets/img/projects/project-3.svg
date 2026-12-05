@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice">
+<!-- Изображение-заглушка проекта. Замените на фотографию (16:10, от 800×500 px) -->
+<rect width="800" height="500" fill="#f5e9cc"/>
+<circle cx="650" cy="144" r="46" fill="#fff" opacity=".7"/>
+<path d="M0 300 C160 268 320 270 480 280 C620 290 720 270 800 265 V500 H0Z" fill="#e6d3a3"/>
+<path d="M0 350 C200 320 420 345 600 335 C700 330 760 322 800 325 V500 H0Z" fill="#c4a65a"/>
+<path d="M0 410 C260 390 520 405 800 395 V500 H0Z" fill="#8a7a32"/>
+<g fill="#3a3427" opacity=".85"><rect x="300" y="300" width="44" height="30"/><path d="M294 300 L322 278 L350 300Z" fill="#6b4632"/></g>
+</svg>

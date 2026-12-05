@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 160">
+<!-- Логотип-заглушка. Замените файл на логотип партнёра (SVG/PNG, желательно горизонтальный) -->
+<rect x="26" y="54" width="68" height="52" rx="6" fill="none" stroke="#315318" stroke-width="6"/><path d="M26 80 H94 M60 54 V106" stroke="#315318" stroke-width="5"/>
+<text x="112" y="94" font-family="Ubuntu, Arial, sans-serif" font-weight="700" font-size="44" fill="#315318" letter-spacing="2">АСМ</text>
+</svg>

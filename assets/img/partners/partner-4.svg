@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 160">
+<!-- Логотип-заглушка. Замените файл на логотип партнёра (SVG/PNG, желательно горизонтальный) -->
+<path d="M26 112 L60 46 L94 112Z" fill="none" stroke="#315318" stroke-width="7" stroke-linejoin="round"/>
+<text x="112" y="94" font-family="Ubuntu, Arial, sans-serif" font-weight="700" font-size="44" fill="#315318" letter-spacing="2">ЦРП</text>
+</svg>

@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Сельские исследования — экспертная сеть исследователей сельских территорий</title>
+  <meta name="description" content="«Сельские исследования» — экспертная сеть исследователей, объединённых интересом к сельской проблематике и устойчивому развитию сельских территорий.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Ubuntu:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+
+  <!-- ===================== ШАПКА ===================== -->
+  <header class="site-header">
+    <div class="container site-header__inner">      <a class="logo" href="index.html" aria-label="Сельские исследования — на главную">
+        <span class="logo__text">Сельские исследования<small>Экспертная сеть</small></span>
+      </a>
+
+      <button class="burger" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Открыть меню">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav" id="site-nav" aria-label="Основное меню">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="index.html" aria-current="page">Главная</a></li>
+          <li><a class="nav__link" href="participants.html">Участники ЭС</a></li>
+          <li><a class="nav__link" href="social-design.html">Проекты</a></li>
+          <li><a class="nav__link" href="partners.html">Партнеры сети</a></li>
+          <li><a class="nav__link" href="library.html">Библиотека</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ===================== БЛОК 1. ПЕРВЫЙ ЭКРАН =====================
+         ФОНОВОЕ ИЗОБРАЖЕНИЕ: замените путь в style="background-image: ..."
+         на свою фотографию, например url('assets/img/hero.jpg').
+         Рекомендуемый размер — от 1920×1080 px. -->
+    <section class="hero" style="background-image: url('assets/img/hero-sunflower-2023.jpg');" aria-labelledby="hero-title">
+      <div class="container">
+        <div class="hero__content">
+                  <h1 class="hero__title" id="hero-title">Сельские территории: откройте их <span class="nowrap">по-новому</span></h1>
+          <p class="hero__text">«Сельские исследования» – экспертная сеть исследователей, объединённых интересом к сельской проблематике и развитию сельских территорий Ресурс создан как открытое пространство для профессионального взаимодействия, обмена знаниями и координации научной работы</p>
+        </div>
+      </div>
+      <p class="hero__credit">«Поле подсолнухов». Елена Саяпина. 2023 год</p>
+      <a class="hero__scroll" href="#publications" aria-label="Прокрутить к публикациям"></a>
+    </section>
+
+    <!-- ===================== БЛОК 2. АКТУАЛЬНЫЕ ПУБЛИКАЦИИ =====================
+         Каждая карточка — ссылка на PDF. Чтобы заменить публикацию:
+         1) положите PDF в папку assets/files/publications/;
+         2) укажите путь к нему в href;
+         3) замените год, название и выходные данные. -->
+    <section class="section" id="publications" aria-labelledby="publications-title">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title" id="publications-title">Актуальные публикации</h2>
+        </div>
+
+        <ul class="pub-list" data-home-publications></ul>
+
+        <div class="section__actions">
+          <a class="btn btn--primary" href="library.html">Полный список публикаций</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== БЛОК 3. ПАРТНЁРЫ НАШЕЙ СЕТИ =====================
+         Чтобы добавить партнёра — скопируйте блок <li class="carousel__item"> целиком,
+         замените путь к логотипу (src), alt и название. Копии для бесконечной
+         прокрутки скрипт создаст сам. Логотипы лежат в assets/img/partners/. -->
+    <section class="section" aria-labelledby="partners-title">
+      <div class="container">
+        <div class="section__head section__head--center">
+          <h2 class="section__title" id="partners-title">Партнеры сети</h2>
+          <p class="section__lead">Организации и учреждения, содействующие созданию и развитию нашего проекта</p>
+        </div>
+
+        <div class="carousel" data-carousel role="region" aria-roledescription="карусель" aria-label="Карточки партнёров">
+          <button class="carousel__btn carousel__btn--prev" type="button" data-carousel-prev aria-label="Предыдущие партнёры"></button>
+          <div class="carousel__viewport">
+            <ul class="carousel__track">
+              <li class="carousel__item">
+                <a class="carousel__card" href="https://journals.rudn.ru/political-science" target="_blank" rel="noopener noreferrer">
+                  <p class="carousel__name">Журнал «Вестник РУДН. Политология»</p>
+                </a>
+              </li>
+              <li class="carousel__item">
+                <a class="carousel__card" href="https://journalsr.kubsu.ru/index" target="_blank" rel="noopener noreferrer">
+                  <p class="carousel__name">Южно-российский журнал социальных наук</p>
+                </a>
+              </li>
+              <li class="carousel__item">
+                <a class="carousel__card" href="http://www.iagpran.ru/" target="_blank" rel="noopener noreferrer">
+                  <p class="carousel__name">Институт аграрных проблем РАН</p>
+                </a>
+              </li>
+              <li class="carousel__item">
+                <a class="carousel__card" href="http://www.viapi.ru/" target="_blank" rel="noopener noreferrer">
+                  <p class="carousel__name">Отдел информатизации АПК ВИАПИ им.<br>А.А. Никонова</p>
+                </a>
+              </li>
+              <li class="carousel__item">
+                <a class="carousel__card" href="https://asu-edu.ru/departments/635-nauchno-issledovatelskii-centr-issledovaniia-problem-uga-rossii-i-prikaspiia.html" target="_blank" rel="noopener noreferrer">
+                  <p class="carousel__name">НИЦ исследования проблем Юга России и Прикаспия</p>
+                </a>
+              </li>
+            </ul>
+          </div>
+          <button class="carousel__btn carousel__btn--next" type="button" data-carousel-next aria-label="Следующие партнёры"></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section announcements" aria-labelledby="announcements-title">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title" id="announcements-title">Анонсы мероприятий</h2>
+        </div>
+
+        <article class="announcement-card">
+          <header class="announcement-card__head">
+            <time class="announcement-card__date" datetime="2026-12-04">04.12.2026</time>
+            <h3 class="announcement-card__title">10-11 декабря 2026 г. состоится Ежегодная Всероссийская научная конференция РАПН с международным участием «Социальная архитектура для политической консолидации общества: идеи, проекты и практики»</h3>
+          </header>
+          <div class="announcement-card__more" id="announcement-more-rapn">
+            <div class="announcement-card__more-inner">
+              <div class="announcement-card__body">
+                <p>Темы докладов в проблемном поле политической руралистики:</p>
+                <ul class="announcement-card__talks">
+                  <li>«Социальная архитектура в политике развития сельских территорий (компаративный анализ)», Мирошниченко Инна Валерьевна, Краснодар, КубГУ.</li>
+                  <li>«Проектный подход в консолидации сельских сообществ юга России», Шпиро Лаура Артуровна, Краснодар, КубГУ.</li>
+                  <li>«Социальное проектирование в политике развития сельских территорий Юга России: постановка проблемы», Ячменник Кристина Владимировна, Краснодар, КубГУ.</li>
+                  <li>«Социальная архитектура продвижения «новой сельскости»», Морозова Елена Васильевна, Краснодар, КубГУ.</li>
+                  <li>«Политика в сфере транспорта как фактор преодоления депопуляции сельских территорий (на примере Республики Дагестан)», Садыкова Эсмира Фирудиновна, Краснодар, КубГУ.</li>
+                  <li>«Практики гражданского участия сельской молодежи (по материалам Краснодарского края)», Клычева Ульяна Александровна, Краснодар, КубГУ.</li>
+                  <li>«Предпочтения населения Кузбасса как ресурс стратегического планирования развития сельских территорий», Матвеева Елена Викторовна, Кемерово, Кузбасский ГАУ.</li>
+                </ul>
+                <p>Подробнее познакомиться с программой конференции можно на официальном сайте организаторов: <a href="https://www.rapn.ru">https://www.rapn.ru</a></p>
+              </div>
+            </div>
+          </div>
+          <div class="announcement-card__actions">
+            <button class="btn btn--outline btn--small" type="button" data-more-toggle aria-expanded="false" aria-controls="announcement-more-rapn">
+              <span class="btn__label">Подробнее</span> <span class="btn__icon" aria-hidden="true"></span>
+            </button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== ПОДВАЛ ===================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__top">
+        <div class="site-footer__contact">
+          <p class="site-footer__title">Экспертная сеть по исследованию сельских территорий</p>
+          <a class="site-footer__email" href="mailto:ruralistica@kubsu.ru">ruralistica@kubsu.ru</a>
+        </div>
+      </div>
+      <nav class="footer-nav" aria-label="Меню в подвале">
+        <ul class="footer-nav__list">
+          <li><a href="index.html" aria-current="page">Главная</a></li>
+          <li><a href="participants.html">Участники ЭС</a></li>
+          <li><a href="social-design.html">Проекты</a></li>
+          <li><a href="partners.html">Партнеры сети</a></li>
+          <li><a href="library.html">Библиотека</a></li>
+        </ul>
+      </nav>
+      <p class="site-footer__bottom">© 2026</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/publications.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
